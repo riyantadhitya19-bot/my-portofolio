@@ -1,0 +1,29 @@
+==================================================
+    INSTRUKSI MENYIMPAN FOTO PROFIL
+==================================================
+
+Anda telah mengupload foto yang bagus! 
+
+Untuk menggunakan foto tersebut di website:
+
+1. SAVE/SIMPAN foto yang Anda upload tadi
+   
+2. RENAME foto menjadi: profile.jpg
+   
+3. COPY foto tersebut ke folder:
+   C:\Users\Cikande-Marketing\Desktop\Riyant Adhitya Adji Portofolio\public\
+   
+4. REFRESH browser - foto akan langsung muncul!
+
+==================================================
+
+CATATAN:
+- Website sudah siap menampilkan foto Anda
+- Foto akan muncul di bagian atas (Hero section)
+- Bentuknya bulat dengan border biru yang elegan
+- Jika foto belum ada, akan muncul icon placeholder
+
+Path lengkap untuk foto:
+C:\Users\Cikande-Marketing\Desktop\Riyant Adhitya Adji Portofolio\public\profile.jpg
+
+==================================================
